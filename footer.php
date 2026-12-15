@@ -74,13 +74,15 @@
                                         USA
                                     </li>
                                     <li>
+                                        <span>David Olvera</span>
                                         <a href="tel:+19152270023"
                                             >+1 (915) 227-0023</a
                                         >
                                     </li>
                                     <li>
-                                        <a href="tel:+19152582020"
-                                            >+1 (915) 258-2020</a
+                                        <span>Samuel Jiménez</span>
+                                        <a href="tel:+17203232563"
+                                            >+1 (720) 323-2563</a
                                         >
                                     </li>
                                     <li>
@@ -90,7 +92,7 @@
                                     </li>
                                 </ul>
 
-                                <ul class="list-unstyled mb-4">
+                                <!-- ul class="list-unstyled mb-4">
                                     <li>
                                         México
                                     </li>
@@ -109,7 +111,7 @@
                                             >ventas@jgsolutions.mx</a
                                         >
                                     </li>
-                                </ul>
+                                </ul -->
 
                                 <ul class="list-unstyled">
                                     <li>

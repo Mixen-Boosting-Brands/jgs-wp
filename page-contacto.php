@@ -44,13 +44,15 @@ get_header(); ?>
                     <li class="mb-2">
                         <ul class="list-inline">
                             <li class="list-inline-item">
+                                <span>David Olvera</span>
                                 <a href="tel:+19152270023"
                                     >+1 (915) 227-0023</a
                                 >
                             </li>
                             <li class="list-inline-item">
-                                <a href="tel:+19152582020"
-                                    >+1 (915) 258-2020</a
+                                <span>Samuel Jiménez</span>
+                                <a href="tel:+17203232563"
+                                    >+1 (720) 323-2563</a
                                 >
                             </li>
                         </ul>
@@ -62,13 +64,13 @@ get_header(); ?>
                     </li>
                 </ul>
 
-                <p
+                <!-- p
                     class="mb-2" data-aos="fade-up"
                     data-aos-duration="1000"
                     data-aos-delay="400"
-                >México</p>
+                >México</p -->
 
-                <ul
+                <!-- ul
                     class="list-unstyled"
                     data-aos="fade-up"
                     data-aos-duration="1000"
@@ -93,7 +95,7 @@ get_header(); ?>
                             >ventas@jgsolutions.mx</a
                         >
                     </li>
-                </ul>
+                </ul -->
 
                 <ul
                     class="list-unstyled"
